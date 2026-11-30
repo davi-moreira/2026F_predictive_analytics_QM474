@@ -4683,3 +4683,12 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
 - **Judge-facing files brought to the IRB-approved v6 text** (private research repo): judging rubric (ratings decide the Launch Award, not grades), judge guide, judge forms, Demo Day rubric, and the Dec 1 and Dec 8 judge emails. Course task #70 closed.
 - **Purdue OneDrive sharing tested** with an outside personal address: view-only sharing with specific people works; the expiration date has no time, so judge folders are unshared by hand at noon on Dec 11 (TA runbook updated). Davi still to open the test invitation signed out.
 - **PERA comment posted** (Nov 26, 11:55 AM) describing the four judging privacy safeguards and asking whether any needs a modification; waiting for the IRB coordinator's answer.
+
+## 2026-11-30 — Course Case Competition graded (drafts) and results announcement drafted
+
+- **Leaderboards:** the Kaggle private and public leaderboards were read in Chrome after the Nov 29 close (26 teams) and saved to the gitignored `_adm/_grade/2026F/case_competition/leaderboard/`. The "Raw Data" CSV, which carries usernames and emails, was not downloaded.
+- **Submissions:** the Brightspace "Rank Code Submission" zip from `_adm/_inbox/` was unpacked per group (26 groups; three uploaded twice, and only the last upload is graded).
+- **Grading:** the formula of record is Leaderboard 60 (rank-scaled, ties share the average rank) + Team Participation 20 (six-criterion notebook rubric, anchors in `RUBRIC_FOR_REVIEWERS.md`) + Peer Evaluation 20 (default full until the Dec 7–11 survey) − penalties. Six parallel reviewers scored the notebooks, followed by one calibration pass. Everything is reproducible with `grade.py`.
+- **Brightspace:** all 26 grades and their formatted feedback were saved as **unpublished drafts** through the feedback API. Each was checked for score, `IsGraded:false` and bullet count. Nothing was published.
+- **Announcement:** "Course Case Competition: Final Results and Congratulations" (top 3 per section, thanks to all teams) was saved as a Brightspace **Draft**. The source is `_announcements/2026F/case_competition_results_2026F.md`.
+- **Open for Davi:** the file-name penalties, the team-name penalty interpretation, one notebook that trains no model, and whether to post the announcement as drafted. Details are in `_adm/_grade/2026F/case_competition/README.md`.
