@@ -4692,3 +4692,15 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
 - **Brightspace:** all 26 grades and their formatted feedback were saved as **unpublished drafts** through the feedback API. Each was checked for score, `IsGraded:false` and bullet count. Nothing was published.
 - **Announcement:** "Course Case Competition: Final Results and Congratulations" (top 3 per section, thanks to all teams) was saved as a Brightspace **Draft**. The source is `_announcements/2026F/case_competition_results_2026F.md`.
 - **Open for Davi:** the file-name penalties, the team-name penalty interpretation, one notebook that trains no model, and whether to post the announcement as drafted. Details are in `_adm/_grade/2026F/case_competition/README.md`.
+
+## 2026-11-30 — Poster-to-Product: prototype deadline corrected on Brightspace
+
+- **Davi's rule:** the prototype is submitted as `prototype_link.txt` in the team's G2 Sprint Review folder, **before the team's Round 03 meeting and by Thu Dec 3, 11:59 PM at the latest**. It is not due on prototype day. The slides and the AI check log stay due 11:59 PM the day before the meeting.
+- **Updated on Brightspace (through Chrome):**
+  - the G2 assignment instructions;
+  - the Stage 3 (Prototype) and Stage 4 (Test: Truth) pages, and the G2 instructions PDF;
+  - today's "Where to Submit Your Prototype" announcement, which now says the prototype is not due tonight;
+  - the Nov 29 and Dec 2 Poster-to-Product announcements;
+  - today's Important Dates and the master copy.
+- No dates, release times or notifications changed. The G2 folder still closes Thu Dec 3, 11:59 PM.
+- **Sources updated:** `p2p_launch_data.py`, `build_announcements.py` and `build_brightspace_spec.py`. Reusable pages and PDFs say "the night before Session 5"; announcements and Important Dates give "Thu Dec 3".
