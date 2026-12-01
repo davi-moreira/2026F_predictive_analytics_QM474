@@ -90,6 +90,13 @@ Poster-to-Product is worth **5%** of your course grade, scored out of 100 points
 - To be eligible, submit a complete Launch Package on time and present on your Demo Day.
 - The award is separate from your grade: the judges never see your grades, and your grades never use the judges' scores. Winners are announced by **Mon Dec 14**.
 
+## No names, no faces
+
+Industry judges outside Purdue review your Launch Package, so nothing they see may identify you. The product, its link, the one-page brief and the judges' copy of your poster show no names, emails, Purdue IDs, usernames, photos or faces, and no team number.
+
+- **The three-minute video.** You don't appear in the video. Record your screen while you use the product, and narrate in your own voice to guide the viewer through it. Nobody from the team is on camera: no faces, no webcam or picture-in-picture, no photos of you. Nothing in the video identifies you either: no names, emails, Purdue IDs, usernames, profile pictures or team number, whether spoken, in the captions or credits, or anywhere on screen (close other tabs, account menus and notifications before you record). Upload it from an account whose public name isn't yours.
+- **Before you submit,** watch and listen to the whole video, and look through everything else, for names and faces. The course runs the same check before the judges get anything.
+
 ## Keep Your Work
 
 **Your product is yours. The AI workspace is not.** The course's AI workspace closes after **Sat Dec 12**, and the team projects, chats and artifacts inside it close with it. Starting on Launch Day (Mon Dec 7), you save a **Launch Archive** on your own computer: the product's own files, the Launch Package, the slides, the final notebook, the data (only if it may be shared), the Sprint Log and your own AI conversations, with a README that explains what it is, how to open it and how to pick it up again. A GitHub repository is optional: private as a backup, or public as a portfolio.

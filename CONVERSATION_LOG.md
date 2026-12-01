@@ -4704,3 +4704,15 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
   - today's Important Dates and the master copy.
 - No dates, release times or notifications changed. The G2 folder still closes Thu Dec 3, 11:59 PM.
 - **Sources updated:** `p2p_launch_data.py`, `build_announcements.py` and `build_brightspace_spec.py`. Reusable pages and PDFs say "the night before Session 5"; announcements and Important Dates give "Thu Dec 3".
+
+## 2026-12-01 — Poster-to-Product: nobody from the team appears in the three-minute video
+
+- **Rule (Davi):** the video students submit in the G4 Launch Package is a screen recording of the product, narrated in their own voices. Students can speak and guide the viewer, but nobody from the team appears in it: no face, webcam, picture-in-picture or photo. Nothing in it may identify them either: no names, emails, Purdue IDs, usernames, profile pictures or team number, whether spoken, in the captions or on screen.
+- **Single source:** `VIDEO_RULE` in `p2p_launch_data.py`. The build rules, the Launch Award rule, the G4 submission list, steps and launch requirement, and the Stage 5 (storyboard) and Stage 6 (record) items now carry it. The Nov 25 notes under Videos 7, 12 and 15 moved into the generator as `VIDEO_NOTES`, and Video 12's note now states the rule. The video itself was not re-recorded.
+- **Website:** the Poster-to-Product tab has a new "No names, no faces" section.
+- **Brightspace (Chrome, verified):**
+  - G4 assignment instructions: only the video sentence was replaced. Dates, grade item, group and category are unchanged.
+  - Overview, Stage 3, Stage 5 and Stage 6 pages: each live body matched its backup before the overwrite and matches the new copy after it. Topic release dates and visibility are unchanged.
+  - G4 PDF and Team Playbook PDF: byte-identical to the local copies.
+  - Dec 4 and Dec 7 scheduled announcements: edited through Update and still Scheduled at 7:00 AM.
+- **TA side:** in the privacy gate's hand check (`P2P_TA_BRIEFING_2026F.md`, `privacy_gate.py`), TAs now watch every video with the sound on and flag anyone on camera or any name said aloud. The decision is recorded in `P2P_PLAN_2026F.md`.
