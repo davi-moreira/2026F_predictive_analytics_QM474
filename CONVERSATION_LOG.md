@@ -4732,3 +4732,12 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
   - The size of those bonuses against the syllabus wording is left for Davi.
 - **Unchanged, by design:** ungraded items still count as 0 and the final grade is auto-released, so the running percentage reads low until the remaining grades and drafts are published.
 - Grading records stay in the gitignored `_adm/_grade/2026F/case_competition/`.
+
+## 2026-12-02 — Poster-to-Product: judge list received (26 background-checked judges)
+
+- **Source:** the Office of Business Partnerships sent the volunteer spreadsheet on Dec 1. On Dec 2 Alumni Engagement confirmed that no one else completed the School's background check and asked that **only the volunteers shaded green be contacted**. That gives **26 judges**; the 15 unshaded volunteers are never contacted or used.
+- **Filed privately** (git-ignored `_adm/_qm474_poster_product/launch_journey_2026F/judges/`): the original spreadsheet, a roster of the 26 with judge codes J01–J26 and status columns, and a README with the rules.
+- **Assignment check:** a dry run of `assign_judges.py` with 26 judges and k = 2 gives 156 reviews, 6 projects per judge plus 2 practice, balanced across formats.
+- **Rubric PDF fixed:** the Oct 21 judging-rubric PDF still said judges' ratings feed the product grade. It was rebuilt from the v6 `judge_rubric.md` (ratings decide the Launch Award only) and the old file was moved to `superseded/`.
+- **Drafts (not sent):** the individual Start Form email to each judge, which replaces E3 and adds thanks, the timeline, no discussion of ratings until grades post, and an opt-in question about listing judges' names for students; and a reply-all thank-you to the Office of Business Partnerships asking whether the School sends judges a small thank-you (also an Outlook draft). No research content goes to judges (IRB v6).
+- **Tracked** on course-task #1.
