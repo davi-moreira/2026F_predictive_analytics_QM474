@@ -4716,3 +4716,19 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
   - G4 PDF and Team Playbook PDF: byte-identical to the local copies.
   - Dec 4 and Dec 7 scheduled announcements: edited through Update and still Scheduled at 7:00 AM.
 - **TA side:** in the privacy gate's hand check (`P2P_TA_BRIEFING_2026F.md`, `privacy_gate.py`), TAs now watch every video with the sound on and flag anyone on camera or any name said aloud. The decision is recorded in `P2P_PLAN_2026F.md`.
+
+## 2026-12-02 — Gradebook totaled 85, not 100: fixed in Brightspace
+
+- **Report:** a student emailed that the Brightspace final grade was out of 85 and that the Final Project and the Course Case Competition did not reach their syllabus weights. Confirmed: three weighted categories had no grade items. They were Case Competition Team Participation (4%), Case Competition Peer Evaluation (4%) and Final Project Peer Evaluation (7%), and Brightspace drops empty categories from the total.
+- **Grade items added** (Davi's instruction): Case Competition Team Participation (/20), Case Competition Peer Evaluation (/20), Final Project Peer Evaluation (/100). Category weights sum to 100 and every student's final grade is now calculated out of 100.
+- **Case Competition split and published** (Davi's instruction):
+  - The Rank Code Submission assignment is now out of 60 and holds Leaderboard Performance. The syllabus scores this part on the final standing and on the submitted code, so the submission penalties come off it.
+  - Team Participation (/20) is its own item.
+  - Both are published. Every team's course-grade contribution equals the Nov 30 total exactly.
+  - Peer Evaluation stays ungraded until the Dec 7–11 survey.
+- **Extra credit aligned with the syllabus:**
+  - DataCamp weight 10 → 5: max 5, 1% of the course grade per completed course.
+  - The three Participation extra-credit items are now bonus items. They no longer count against students who skip them, and the Participation base is 137 points.
+  - The size of those bonuses against the syllabus wording is left for Davi.
+- **Unchanged, by design:** ungraded items still count as 0 and the final grade is auto-released, so the running percentage reads low until the remaining grades and drafts are published.
+- Grading records stay in the gitignored `_adm/_grade/2026F/case_competition/`.
