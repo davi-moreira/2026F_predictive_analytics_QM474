@@ -4755,3 +4755,16 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
 - Drafted a reply-all in Outlook (not sent). Main asks: validate the weather gain on the final CatBoost with paired folds (the Nov 25 approval condition), with six monthly folds recommended. The poster must not call CatBoost the champion over XGBoost (mean +0.0019, mixed signs). Other asks: paired panels for each decision, fold SD, the margin's business meaning, a QR label, the Open-Meteo typo, references, and the file name 04.pdf. The email record and reviewer numbers are in `_adm/_qm_showcase/2026F/2026-12-03_g04_poster_feedback_email.txt`.
 - The email uses the nb08 rule the team was graded on. Under Amendment 1's fold-corrected interval, the CatBoost–logistic regression gain would be unresolved with three folds (0.007 to 0.050). That point is left for Davi to decide.
 - README and task #66 updated; Prateek confirmed posters go to the Copy Center when ready, and Davi will send all four on Mon Dec 7.
+
+## 2026-12-03 — Poster-to-Product: when judges' names reach students; the School's thank-you to judges
+
+- **Release rule (Davi):** judges' names never reach students before the teams have received their evaluations. The judge list goes on Brightspace only after three things: judging closes (Fri Dec 11, noon), every judge's reviews are in, and the Launch Award results and judges' comments have posted (planned by Mon Dec 14). It lists only judges who said yes and never says who reviewed which team.
+- **Judge email revised** (gitignored `_adm/_qm474_poster_product/outreach/2026-12-02_judge_outreach_individual.md`):
+  - it tells judges this timing;
+  - it asks two opt-in questions: name, title and company; and, separately, the LinkedIn profile, so students can connect;
+  - it says the ratings will not negatively affect any grade and are used for the product competition (the top three teams per section get extra credit).
+  - Roster now has a `linkedin_ok` column. P2P plan, judges README and memory updated. No judge names in this log.
+- **Office of Business Partnerships answer on gifts:**
+  - Alumni Relations thanks all P2P judges by email in early January, once Davi sends the list of judges who completed their reviews; he can add a message.
+  - Its yearly token for all School volunteers goes out in the summer.
+  - Davi may send his own gift, with their help (grant recognition line \$150, spend by Dec 31). A short reply-all draft was left in Outlook (not sent).
