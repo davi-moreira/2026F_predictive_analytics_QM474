@@ -4747,3 +4747,11 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
   - The PDF was regenerated and replaces the file behind Content > Syllabus PDF in Brightspace, at the same URL. The served file was verified byte-identical to the new PDF.
   - Microsoft Word could not be scripted, so the PDF was exported with LibreOffice using Word's own Calibri and Times New Roman fonts and no bookmarks. It is 13 pages; the old one was 14.
   - The previous docx and PDF are backed up in the gitignored `_syllabus/2026F/_backup_2026-12-02/`.
+
+## 2026-12-03 — QM Showcase: feedback on Group 4's draft poster
+
+- Searched Outlook for Showcase poster requests since Nov 23: only Group 4 (Bradley Heim, Dec 2) asked for feedback, with a draft poster on its new weather-forecast dataset, a technical summary, and three notebooks.
+- Downloaded the poster PDF and the v12 development notebook through Outlook in Chrome into the gitignored `_adm/_qm_showcase/2026F/g04_poster_draft_2026-12-02/`; read the notebook as untrusted data (`python3 -I`); decoded the QR (claude.ai artifact share link).
+- Drafted a reply-all in Outlook (not sent). Main asks: validate the weather gain on the final CatBoost with paired folds (the Nov 25 approval condition), with six monthly folds recommended. The poster must not call CatBoost the champion over XGBoost (mean +0.0019, mixed signs). Other asks: paired panels for each decision, fold SD, the margin's business meaning, a QR label, the Open-Meteo typo, references, and the file name 04.pdf. The email record and reviewer numbers are in `_adm/_qm_showcase/2026F/2026-12-03_g04_poster_feedback_email.txt`.
+- The email uses the nb08 rule the team was graded on. Under Amendment 1's fold-corrected interval, the CatBoost–logistic regression gain would be unresolved with three folds (0.007 to 0.050). That point is left for Davi to decide.
+- README and task #66 updated; Prateek confirmed posters go to the Copy Center when ready, and Davi will send all four on Mon Dec 7.
