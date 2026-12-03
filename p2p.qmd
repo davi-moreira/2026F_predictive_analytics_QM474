@@ -86,7 +86,7 @@ Poster-to-Product is worth **5%** of your course grade, scored out of 100 points
 
 - Industry professionals and alumni review every team's product from home, Dec 8–11, with the judging rubric you already have.
 - Teams are ranked within each section on the judges' average product rating. Every member of the **top 3 teams in each section** gets **+5% on the final course grade**.
-- Ties are broken by *Decision usefulness*, then *Evidence and honesty*, then *Clarity and ease of use*; teams still tied all win.
+- Ties are broken by the judges' award recommendations (how strongly each judge recommends your product for the award), then *Decision usefulness*, then *Evidence and honesty*, then *Clarity and ease of use*; teams still tied all win.
 - To be eligible, submit a complete Launch Package on time and present on your Demo Day.
 - The award is separate from your grade: the judges never see your grades, and your grades never use the judges' scores. Winners are announced by **Mon Dec 14**.
 
