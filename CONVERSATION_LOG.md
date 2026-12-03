@@ -4772,3 +4772,24 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
 ## 2026-12-03 — QM Showcase rubric drafts
 
 Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criteria, 20/30/30/20, scored 1–5) as a PDF attachment, added in Outlook web through Chrome. One goes to the QM clinical faculty who were invited to the Dec 3 meeting, plus the other QM 474 instructor. The other four go to the four selected QM 474 teams, asking them to adapt their posters to the rubric before the Dec 6 poster deadline. Details are in the gitignored `_adm/_qm_showcase/2026F/README.md`; tracked under course-task #66.
+
+## 2026-12-03 — Poster-to-Product: the 26 judge emails sent
+
+- At Davi's request, using his edited text (gitignored `_adm/_qm474_poster_product/outreach/2026-12-03_judge_email.txt`), Claude created 26 individual Outlook drafts, attached the v6 rubric PDF to each in Outlook web through Chrome, checked each one (first name, judge code, recipient, attachment) and sent them, 3:28–3:47 PM ET.
+- Sent Items holds all 26, each with the attachment; the addresses match the private roster one to one; no judge draft is left in Drafts.
+- Three judges have no LinkedIn on file (the earlier note said one); their emails ask for the link. Roster `start_form_email_sent` = 2026-12-03 for all 26.
+- Still to do: the Start Form closes Sun Dec 6; on Mon Dec 7, re-run `assign_judges.py` with the judges who completed it; record the `list_name_ok` / `linkedin_ok` replies. Davi has not yet sent the reply-all draft to Jackie Knotts. Tracked in course-task #1. No judge names in this log.
+
+## 2026-12-03 — Poster-to-Product showcase: permission plan drafted (sent only after grades)
+
+- **Goal (Davi):** after the course, publish the Fall 2026 Poster-to-Product work on his personal website's Experiential Learning page (product, video, brief and poster side by side), and reuse it as examples for students in future editions of the course and of the activity.
+- **Decisions:**
+  - Every student is asked for written permission through a Purdue-login Qualtrics form, sent only **after final grades are released**, so no answer can affect a grade.
+  - A team's item is shared only if every member agrees to it; no answer counts as no.
+  - Names are each student's choice. If anyone opts out, the poster is shown without its author block.
+  - It is kept fully separate from the research study.
+- **Why consent even without names:** the work is part of FERPA education records, students keep copyright under Purdue Policy I.A.1, and the public conference posters make "anonymous" products identifiable (34 CFR 99.31(b)(1)).
+- **Drafts (not sent, not built), all in gitignored folders:**
+  - the plan, the Qualtrics import file and a Registrar confirmation email, in `_adm/_qm474_poster_product/showcase_2026F/`;
+  - the post-grades email and a Jan 11 reminder, in `_announcements/2026F/`.
+- **Proposed timeline:** the form opens the day after grades are released; reminder Mon Jan 11, 2027; closes Fri Jan 22; the portal is built by mid-February.
