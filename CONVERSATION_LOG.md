@@ -4768,3 +4768,7 @@ Davi asked for every ungraded, past-due item to be graded as drafts for his revi
   - Alumni Relations thanks all P2P judges by email in early January, once Davi sends the list of judges who completed their reviews; he can add a message.
   - Its yearly token for all School volunteers goes out in the summer.
   - Davi may send his own gift, with their help (grant recognition line \$150, spend by Dec 31). A short reply-all draft was left in Outlook (not sent).
+
+## 2026-12-03 — QM Showcase rubric drafts
+
+Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criteria, 20/30/30/20, scored 1–5) as a PDF attachment, added in Outlook web through Chrome. One goes to the QM clinical faculty who were invited to the Dec 3 meeting, plus the other QM 474 instructor. The other four go to the four selected QM 474 teams, asking them to adapt their posters to the rubric before the Dec 6 poster deadline. Details are in the gitignored `_adm/_qm_showcase/2026F/README.md`; tracked under course-task #66.
