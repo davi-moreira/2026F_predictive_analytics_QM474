@@ -4793,3 +4793,10 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
   - the plan, the Qualtrics import file and a Registrar confirmation email, in `_adm/_qm474_poster_product/showcase_2026F/`;
   - the post-grades email and a Jan 11 reminder, in `_announcements/2026F/`.
 - **Proposed timeline:** the form opens the day after grades are released; reminder Mon Jan 11, 2027; closes Fri Jan 22; the portal is built by mid-February.
+
+## 2026-12-03 — Poster-to-Product: required award recommendation on the judge Review Form
+
+- Davi asked for the QM Project Showcase's award question on the P2P judge form, required. The Showcase judging form (Qualtrics `SV_1He16hFdsA91cVM`, Q3) asks "Do you recommend this project for an award at this QM Project Showcase?" on a one-row Likert matrix: Do not recommend · Neutral · Recommend · Strongly recommend · Top-tier, must receive an award, with Force response.
+- The P2P Review Form is generated on Dec 8 by `make_qualtrics_review_txt.py` (gitignored `_adm/.../materials_fall2026/`). Every student-project block now ends its ratings with "Do you recommend this project for the Launch Award, this course's product competition?" on the same scale (PA/PB excluded). Advanced Format can't set requirements, so the build guide now says to tick the AWARD questions and set Force response after import.
+- `score_judge_reviews.py` adds the recommendation to `product_points.csv` (mean 1–5 over product reviews, count, top-tier count) and lists blanks in `problems.csv`; it never enters `research_reviews.csv`. Under IRB v6 this is a course-only change. Tested on mock data.
+- Checked in Qualtrics with a draft test survey (`SV_dpd6CejnEyb9k34`, named "TEST (delete after Dec 8)…"): the import renders like the Showcase question, bulk Force response works, and Preview stops the page with "Response required". The rubric PDF is unchanged; `judge_guide.md` mentions the question. Open: how the recommendation enters the Launch Award ranking (task #72).
