@@ -4814,3 +4814,15 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
   - G2 folder 1686700 instructions;
   - the G2 PDF topic;
   - the Team Playbook topic.
+
+## 2026-12-04 — P2P G1 Step 4: name the data the export cell uses
+
+- A student reported, for the course-materials extra credit, that G1 Step 4 ("Lock the evidence") told the Data Steward to point the export cell at "your data" without saying which data or split. Davi counted it as a valid issue. His answer: the training data behind the poster's cross-validated result, never the test set.
+- Step 4 now names the objects already in the final notebook:
+  - the final model, fitted as on the poster;
+  - `X_train`/`y_train` behind the poster's CV result;
+  - `X_val`/`y_val`, never the test set;
+  - the same splitter (`cv`) and metric.
+  It adds that nothing new has to be created. This matches the comments in `p2p_export_cell.py`.
+- Edited the Fall and Spring 2027 `p2p_launch_data.py` (both gitignored). Rebuilt the G1 PDF and the Team Playbook and copied both to `brightspace_upload/`. The pages and the G1 assignment text are unaffected, since the G1 assignment shows only the goal and the submit list.
+- Still pending in Brightspace: the G1 PDF and Team Playbook topics.
