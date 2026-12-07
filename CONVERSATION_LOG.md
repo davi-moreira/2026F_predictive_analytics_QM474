@@ -4850,3 +4850,14 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - 9:00 AM follow-on: all 13 personal reply drafts were read in Outlook. Their paragraph spacing was already correct. Four that used a generic sentence were edited to state the exact listing each judge approved. All 13 are still unsent, for Davi to send.
 - New private consent record `_adm/_qm474_poster_product/launch_journey_2026F/judges/judge_consent_record_2026F.md` (gitignored). For each judge it holds the verbatim answers to the two opt-in questions, the source email (Outlook link and Message-ID), the exact text and LinkedIn link to show, and the non-repliers, who are not listed. Fourteen said yes to both; none said no; twelve have not answered. The judge list is built from this file only.
 - One more judge completed the Start Form at 8:51 AM, so 19 of 26 have done it. No judge has replied to the follow-ups yet.
+
+## 2026-12-07 — QM Project Showcase: logistics email to the four teams
+
+- On Davi's OK, a reply-all went from Outlook web to each selected team (G4, G5, G11, G16) on its own poster thread, 9:29–9:30 AM. Each one said:
+  - The poster went to the Copy Center. The plan is to hand it out in Wednesday's class (Dec 9); bring it on Friday.
+  - Arrive at 1:45 p.m., 15 minutes before the 2:00 start, to check in and set up. This is inside the 1:30–2:10 check-in window in the organizer's schedule.
+  - Dress business professional, or at least business casual.
+  - Stay to the end for the winners' announcement (about 4:40 p.m.).
+- G11's reply added the three teammates who were not on the poster email.
+- All four confirmed in Sent Items. Details in the gitignored `_adm/_qm_showcase/2026F/README.md`; tracked on course task #66.
+- Pending: the Copy Center's pickup time, so the posters can be handed out Wed Dec 9.
