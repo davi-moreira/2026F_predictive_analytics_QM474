@@ -4838,3 +4838,12 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Print request emailed to Tom (Copy Center) on Dec 7, with 04, 05, 11 and 16.pdf attached. There is no account number: the printing is under Prateek's Showcase event.
 - Files and details are in the gitignored `_adm/_qm_showcase/2026F/` (`print_set/`, README). Tracked on course task #66.
 - Pending: Tom's reply and the pickup before Fri Dec 11.
+
+## 2026-12-07 — P2P judges: Start Form check, reply drafts, 12 follow-ups sent
+
+- Checked the Dec 3 judge email ("your start form and judge code") against the Start Form responses on the morning of Dec 7: 18 of 26 judges have completed it; 8 have not.
+- 14 judges replied to the Dec 3 email, all yes to both opt-ins (name, title and company on the post-judging list; LinkedIn). Davi had already answered one; personal reply drafts for the other 13 are in Outlook, unsent, for Davi to send himself.
+- The 12 judges who did not reply got a follow-up in their Dec 3 thread, sent from Outlook web on Davi's OK: one version for the 5 who completed the Start Form (thanks + the two opt-in questions), another for the 7 who had not (complete it today + the two questions). Three of them, with no LinkedIn on file, were also asked for the link. All 12 were confirmed in Sent Items.
+- Outlook had stored the drafts' paragraphs with zero margins. Blank lines were added between paragraphs before sending; the text did not change.
+- Roster status (`start_form_done`, `list_name_ok`, `linkedin_ok`, notes) and both email texts are in the gitignored `_adm/_qm474_poster_product/` (judges roster and the Dec 2 outreach file, section 4). No judge names or addresses are recorded here.
+- Pending: Davi sends the 13 personal replies; re-run `assign_judges.py` with only the Start Form completers before the folder links go out Tue Dec 8 at noon; set Force response on the `_AWARD` questions after the Review Form import.
