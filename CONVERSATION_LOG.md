@@ -4826,3 +4826,15 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
   It adds that nothing new has to be created. This matches the comments in `p2p_export_cell.py`.
 - Edited the Fall and Spring 2027 `p2p_launch_data.py` (both gitignored). Rebuilt the G1 PDF and the Team Playbook and copied both to `brightspace_upload/`. The pages and the G1 assignment text are unaffected, since the G1 assignment shows only the goal and the submit list.
 - Still pending in Brightspace: the G1 PDF and Team Playbook topics.
+
+## 2026-12-07 — QM Project Showcase: final posters checked and sent to print
+
+- All four selected teams (G4, G5, G11, G16) emailed their final Showcase poster by the Dec 6, 11:59 PM deadline.
+- Checks: each file is one page, 34 x 22.5 in, with all fonts embedded, and its QR code opens. G5's QR goes through a qrco.de redirect.
+- Content issues raised with Davi:
+  - G5: a header bar hides part of the Acknowledgments; a typo; the champion is still chosen by the CI lower bound.
+  - G11: the Premier League logo is in the header.
+- Davi chose to print all four as they are.
+- Print request emailed to Tom (Copy Center) on Dec 7, with 04, 05, 11 and 16.pdf attached. There is no account number: the printing is under Prateek's Showcase event.
+- Files and details are in the gitignored `_adm/_qm_showcase/2026F/` (`print_set/`, README). Tracked on course task #66.
+- Pending: Tom's reply and the pickup before Fri Dec 11.
