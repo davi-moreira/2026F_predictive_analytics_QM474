@@ -4907,3 +4907,12 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - **Grading form (Qualtrics, published):** one response per presentation, filled on the professor's phone, never on the projected screen. It records the team, the scorer, attendance, time, the seven G5 rubric rows with the anchors students were given, and feedback boxes. A check page shows the score out of 16 and out of 10, and was tested in Preview.
 - **Scoring script:** a staff script turns the form's export, plus Saturday's classmates' points, into G5 out of 15 and paste-ready feedback for each team.
 - **Run sheet:** it now opens with the classroom-computer steps. Its score pad is gone, because the run sheet is projected.
+
+## 2026-12-08 (evening) — Poster-to-Product judging: folders open without an account
+
+- **Problem:** a volunteer judge reported that the folder link asked for a new account and an authenticator. Folders shared with a person's address make outside addresses sign in as Microsoft guests.
+- **Fix (Davi's decision):** each judge received a short follow-up email with a view-only link to their own folder that opens with no account and stops working Friday, December 11, at noon. All 26 were sent (5:27 to 5:39 PM ET) and checked: one recipient each, the same address as the first email; every link opens its own folder signed out and is refused on any other judge's folder.
+- **A reply to the judge who reported it** is a draft in Davi's mailbox for him to send.
+- **The administrative paperwork left open earlier today was filed at 5:46 PM** and is awaiting an answer.
+- **Lesson for the next edition:** share judges' folders by no-account link with an expiration from the start, and test the judge's path signed out.
+- **Still open:** on Friday at noon the earlier person-by-person shares are removed by hand (the new links end on their own); the scoring export step before Friday.
