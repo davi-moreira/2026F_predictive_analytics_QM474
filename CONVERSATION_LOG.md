@@ -4868,3 +4868,13 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
   - 4 have not answered.
 - Ten personal reply drafts are in Outlook, unsent, for Davi to review and send. A second short follow-up to the four non-answerers was scheduled in Outlook web for Tue Dec 8, 9:00 AM ET.
 - The private consent record and the roster (gitignored `_adm/_qm474_poster_product/launch_journey_2026F/judges/`) hold the verbatim answers, sources and listing text. No judge names or addresses are recorded here.
+
+## 2026-12-07 — P2P judging: questions, practice projects and Review Form prepared (evening)
+
+- Built the remaining judging materials for the Tue Dec 8 noon opening. Everything is in the gitignored `_adm/_qm474_poster_product/launch_journey_2026F/judging/`; its `README.md` is the folder map and the Dec 8, 8–11 AM runbook.
+- Decision questions: eight drafted per team from the posters (six for the form and two spares), checked twice by a second reader who had no key, and passing the option-length rule. They are drafts: none has been checked against a product yet, and the staff check on the morning of Dec 8 decides what is kept.
+- Practice projects A and B are complete (poster, product page, brief, captioned video). Their reference ratings are a draft for Davi and the TAs to agree.
+- Review Form: created in Qualtrics from a generated survey file (answer options in random order, required award question, practice feedback at the end of the two practice reviews). Its text was checked against the keys file. It is not published and has no responses; it is published after the keys are frozen.
+- A wrapper runs the judge assignment script unchanged on the final judge list; the dry run passed. The judges' one-page guide now exists as a PDF made word for word from the approved text.
+- Two practice-video links (Dropbox, view by link) were created; how to remove them is in the README.
+- Pending for Dec 8 before noon: collect the products, privacy gate, product check and key freeze, agree the practice ratings, publish the form, run the assignment, build and share the folders, send the links email. No keys, judge names or student data are recorded here.
