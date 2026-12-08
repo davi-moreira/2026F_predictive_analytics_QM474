@@ -4894,3 +4894,10 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - **Instructor run sheet:** a hidden Brightspace topic in the Poster-to-Product module. It has the order and clock times for both days and both sections, a button for each product, each team's files, the Audience Review QR slide, a 5-minute timer and a G5 score pad.
 - **Audience Review form:** checked as active, published and behind the Purdue login, open through Dec 11, with repeat submissions allowed and no responses yet. The I6 assignment now links it.
 - **To watch:** Team 10's Streamlit app sleeps when idle, so open it before class. Team 20's Claude artifact (presenting Friday) may not be shared publicly.
+
+## 2026-12-08 — Poster-to-Product: judging opened
+
+- **Review form published (4:12 PM ET)** after one last change Davi asked for (the order of two questions).
+- **All 26 volunteer judges have their materials:** each judge's private folder was shared with that judge only, and each received the links email with the one-page guide and the rubric attached (sent 4:50 to 5:04 PM ET). Checked afterward: 26 emails, one recipient each; 26 folders, one person each, no open links.
+- **Judging closes Friday, December 11, at noon (Eastern).** The folders do not close by themselves: stop sharing all 26 by hand at that time.
+- **Open:** one item of administrative paperwork for Davi, and the scoring export step before Friday. Details stay in the private judging folder.
