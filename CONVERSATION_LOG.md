@@ -4861,3 +4861,10 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - G11's reply added the three teammates who were not on the poster email.
 - All four confirmed in Sent Items. Details in the gitignored `_adm/_qm_showcase/2026F/README.md`; tracked on course task #66.
 - Pending: the Copy Center's pickup time, so the posters can be handed out Wed Dec 9.
+- Evening follow-on (9:30 PM): Davi sent the 13 personal replies himself in the morning. All 26 judges have now completed the Start Form, so the assignment can run with the full panel. New answers to the two opt-in questions:
+  - 20 judges said yes to both.
+  - 1 said yes to the list but has no LinkedIn, and offered contact by email instead. Whether to show it is Davi's call.
+  - 1 said no to both, and will not be listed.
+  - 4 have not answered.
+- Ten personal reply drafts are in Outlook, unsent, for Davi to review and send. A second short follow-up to the four non-answerers was scheduled in Outlook web for Tue Dec 8, 9:00 AM ET.
+- The private consent record and the roster (gitignored `_adm/_qm474_poster_product/launch_journey_2026F/judges/`) hold the verbatim answers, sources and listing text. No judge names or addresses are recorded here.
