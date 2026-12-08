@@ -4901,3 +4901,9 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - **All 26 volunteer judges have their materials:** each judge's private folder was shared with that judge only, and each received the links email with the one-page guide and the rubric attached (sent 4:50 to 5:04 PM ET). Checked afterward: 26 emails, one recipient each; 26 folders, one person each, no open links.
 - **Judging closes Friday, December 11, at noon (Eastern).** The folders do not close by themselves: stop sharing all 26 by hand at that time.
 - **Open:** one item of administrative paperwork for Davi, and the scoring export step before Friday. Details stay in the private judging folder.
+
+## 2026-12-08 (cont.) — Demo Day: grading form and classroom run sheet
+
+- **Grading form (Qualtrics, published):** one response per presentation, filled on the professor's phone, never on the projected screen. It records the team, the scorer, attendance, time, the seven G5 rubric rows with the anchors students were given, and feedback boxes. A check page shows the score out of 16 and out of 10, and was tested in Preview.
+- **Scoring script:** a staff script turns the form's export, plus Saturday's classmates' points, into G5 out of 15 and paste-ready feedback for each team.
+- **Run sheet:** it now opens with the classroom-computer steps. Its score pad is gone, because the run sheet is projected.
