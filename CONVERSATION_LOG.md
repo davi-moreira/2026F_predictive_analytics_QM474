@@ -4878,3 +4878,6 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - A wrapper runs the judge assignment script unchanged on the final judge list; the dry run passed. The judges' one-page guide now exists as a PDF made word for word from the approved text.
 - Two practice-video links (Dropbox, view by link) were created; how to remove them is in the README.
 - Pending for Dec 8 before noon: collect the products, privacy gate, product check and key freeze, agree the practice ratings, publish the form, run the assignment, build and share the folders, send the links email. No keys, judge names or student data are recorded here.
+- Dec 8, 9:30 AM follow-on: one administrative step left open in the entry above was completed in the browser on Davi's go-ahead, before the noon opening. Details are in the gitignored plan and the judging folder's README.
+
+- **2026-12-08, 9:35 AM ET (P2P judges):** judge assignment of record made with all 26 background-checked judges (6 projects each + 2 practice; every team reviewed by 6 distinct judges, 2 per format); checks passed. One more judge consented overnight (now 21 yes/yes, 1 name-and-email, 1 no, 3 pending). Details stay in the private `_adm` judge records.
