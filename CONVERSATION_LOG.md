@@ -4916,3 +4916,10 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - **The administrative paperwork left open earlier today was filed at 5:46 PM** and is awaiting an answer.
 - **Lesson for the next edition:** share judges' folders by no-account link with an expiration from the start, and test the judge's path signed out.
 - **Still open:** on Friday at noon the earlier person-by-person shares are removed by hand (the new links end on their own); the scoring export step before Friday.
+
+## 2026-12-09 — QM Project Showcase: posters printed, hand-out moved to Friday
+
+- The Copy Center finished all four Showcase posters on Dec 7, and Davi has them in his office.
+- At Davi's request, a short reply-all went from Outlook web to each selected team (G4, G5, G11, G16) on Dec 9, 8:09–8:11 AM. It said the poster is printed and in his office, and that he will hand it out in Friday's lecture (Dec 11) instead of today. This replaces the Wednesday plan in the Dec 7 email.
+- All four confirmed in Sent Items. Details in the gitignored `_adm/_qm_showcase/2026F/README.md`; tracked on course task #66.
+- Pending: hand out the posters in class on Fri Dec 11, before the 2:00 p.m. Showcase.
