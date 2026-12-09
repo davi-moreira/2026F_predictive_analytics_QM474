@@ -4923,3 +4923,11 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - At Davi's request, a short reply-all went from Outlook web to each selected team (G4, G5, G11, G16) on Dec 9, 8:09–8:11 AM. It said the poster is printed and in his office, and that he will hand it out in Friday's lecture (Dec 11) instead of today. This replaces the Wednesday plan in the Dec 7 email.
 - All four confirmed in Sent Items. Details in the gitignored `_adm/_qm_showcase/2026F/README.md`; tracked on course task #66.
 - Pending: hand out the posters in class on Fri Dec 11, before the 2:00 p.m. Showcase.
+
+## 2026-12-09 (cont.) — Poster-to-Product: instructor-only offline archive in Brightspace
+
+- At Davi's request, an instructor-only "Offline Showcase Archive" now sits in the Poster-to-Product module, right below the online Showcase Gallery in the left menu. The module and its topic are hidden; in View as Learner the module does not appear and the direct link says "Item not available".
+- It keeps every team's work in Brightspace for showing the activity to colleagues after the students' links and the course AI workspace close: 24 of 26 products as playable copies, 25 videos, 26 briefs and posters, and 236 sprint files (G1–G4).
+- Every linked file was checked (366 answer, media sizes match), and products were played from Brightspace.
+- Gaps: one team's product is a Streamlit app (live link only); another's is an AI-workspace artifact, so its offline copy is screenshots until it is exported before the plan is cancelled on Dec 13.
+- Details and rebuild steps are in the gitignored P2P folder (`_adm/_qm474_poster_product/launch_journey_2026F/showcase_offline_2026F/README.md`).
