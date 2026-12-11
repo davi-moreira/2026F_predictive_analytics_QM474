@@ -4931,3 +4931,22 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Every linked file was checked (366 answer, media sizes match), and products were played from Brightspace.
 - Gaps: one team's product is a Streamlit app (live link only); another's is an AI-workspace artifact, so its offline copy is screenshots until it is exported before the plan is cancelled on Dec 13.
 - Details and rebuild steps are in the gitignored P2P folder (`_adm/_qm474_poster_product/launch_journey_2026F/showcase_offline_2026F/README.md`).
+
+## 2026-12-11 — QM Project Showcase: final judging materials sent to the organizers
+
+- The organizer's shared sheet is final: 26 posters, IDs 101–126. The last three (124–126) may not be presented.
+- Judge assignments were rebuilt from it with a fixed seed:
+  - Each of the 27 judges has four posters, none from their own course.
+  - Each of the judges given one of 124–126 has it as a fifth poster, marked "only if this team is present".
+  - Every poster has 4–5 judges.
+  - Checked row by row against the live sheet.
+- The Qualtrics judging form (`SV_1He16hFdsA91cVM`) now lists exactly 101–126 and was republished (it had 0 responses). Its window is unchanged: today 1:30–5:00 PM ET.
+- Print set (6 PDFs):
+  - list of teams
+  - judge assignments, one page per judge, centered
+  - poster ID labels, six per page, number only
+  - QR code and password pass
+  - paper backup form
+  - rubric
+- The print set and the print list are in the Showcase folder in Davi's Dropbox (`qm_project_showcase/docs/2026F/PRINT_2026-12-11/`), outside this repo.
+- At Davi's request, a reply-all went from Outlook web on the organizer's thread at 9:11 AM ET. It went to all seven colleagues and carried the six PDFs. It says Davi will print the material for this afternoon's event. Confirmed in Sent Items with attachments.
