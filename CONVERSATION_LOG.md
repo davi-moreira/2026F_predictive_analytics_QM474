@@ -4983,3 +4983,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Reply-all drafts were created in Outlook for each student; none sent.
 - Drafted the "grades finalized" announcement (thank-you, error reports by Tue Dec 15 11:59 PM, curve planned for Wed Dec 16) in the gitignored `_announcements/2026F/`; not published pending Davi's review.
 - Published the "grades finalized" announcement on Brightspace at 6:51 PM EST, as drafted, on Davi's approval. Grade-review requests close Tue Dec 15 11:59 PM; the curve is planned for Wed Dec 16.
+- Sent the six student replies on Davi's word; all confirmed in Sent Items.
