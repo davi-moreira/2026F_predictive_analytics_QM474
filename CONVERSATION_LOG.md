@@ -4959,3 +4959,11 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - **Prepared, not entered (gradebook-only items):** peer-evaluation import files (default full marks plus two options for the doubt cases), three Attendance options from iClicker Cloud, the Nov 25 FP Peer Review Result import.
 - **Open decisions for Davi:** peer-evaluation doubt cases, Issues EC per-issue value, Attendance rule, FP Instructor Grade, G2 Group 11 (no TA score), G3 three held teams, M03 for two groups at 0, late-work requests in the email drafts.
 - Working files: gitignored `_adm/_grade/2026F/final_grades_2026-12-14/`.
+
+## 2026-12-14 (afternoon) — Grading emails decided one by one, replies sent
+
+- Davi decided each of the 37 student emails through in-chat quizzes. For each decision, the approved reply was sent: by the Outlook connector, or from Outlook on the web when the quoted message had inline images. Each was confirmed in Sent Items, and the superseded drafts were deleted. Two stale drafts were discarded with no reply.
+- **Published:** only the grades an email changed (`IsGraded:true`) — CC file-name penalty cut from -10 to -1 for every team that had it, the peer-evaluation upload item (1/1 where the survey was done), single I3/I4/I5/I6/R3/R4 cases, and G4 for the three teams held for Davi (one with a 10% late penalty, one with a late sign-off accepted, one graded from the on-time package). Everything else stays an unpublished draft.
+- **Attendance:** Rule B, `min(1, rate/0.85)`, plus eight one-session overrides Davi approved from same-day or documented emails. The import file was rebuilt (94 rows); Davi imports it himself (Attendance is import-only).
+- **Issues EC:** 0.25 per confirmed issue (1 point = 1% of the course grade, up to 10). Two cases were checked and published; the other 21 were entered as drafts.
+- Per-email actions: gitignored `_adm/_grade/2026F/final_grades_2026-12-14/email_actions_log.md`.
