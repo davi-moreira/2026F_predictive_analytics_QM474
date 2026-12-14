@@ -4967,3 +4967,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - **Attendance:** Rule B, `min(1, rate/0.85)`, plus eight one-session overrides Davi approved from same-day or documented emails. The import file was rebuilt (94 rows); Davi imports it himself (Attendance is import-only).
 - **Issues EC:** 0.25 per confirmed issue (1 point = 1% of the course grade, up to 10). Two cases were checked and published; the other 21 were entered as drafts.
 - Per-email actions: gitignored `_adm/_grade/2026F/final_grades_2026-12-14/email_actions_log.md`.
+- **Later the same day, on Davi's word:** the 567 morning drafts were published through the feedback API: each was re-posted with its current score and feedback and `IsGraded:true`, then read back. 565 were published, 2 were already published by an email decision, and there were no errors. The 21 Issues EC drafts entered this afternoon stay unpublished.
