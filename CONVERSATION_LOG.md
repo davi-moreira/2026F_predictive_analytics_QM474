@@ -4950,3 +4950,12 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
   - rubric
 - The print set and the print list are in the Showcase folder in Davi's Dropbox (`qm_project_showcase/docs/2026F/PRINT_2026-12-11/`), outside this repo.
 - At Davi's request, a reply-all went from Outlook web on the organizer's thread at 9:11 AM ET. It went to all seven colleagues and carried the six PDFs. It says Davi will print the material for this afternoon's event. Confirmed in Sent Items with attachments.
+
+## 2026-12-14 — End-of-term grading run (drafts only)
+
+- **Email:** every Inbox email that needs an answer has a reply-all draft in Outlook (36 new, 10 reused); nothing sent. The ranked list with links is in `~/.email_agent/reports/2026-12-14.md`.
+- **Brightspace drafts entered through the feedback API (`IsGraded:false`, nothing published):** final course evaluation EC 88, Project Reflection 4 83, P2P I3 41, I4 43, DataCamp EC 53, peer-evaluation upload 28, P2P G3 21 teams (3 held for Davi), G5 Demo Day 26 teams, I6 Audience Reviews 94. Each entry was checked after posting; released-grade counts did not change.
+- **Rules applied:** DataCamp EC follows the syllabus of record (term window, Dec 4 deadline, no two completions within two days of each other, P2P courses completed after the Launch Journey announcement count only for P2P). R4: Part 1 from the Qualtrics login export, Part 2 from the end-page screenshot only (Part 2 stays anonymous).
+- **Prepared, not entered (gradebook-only items):** peer-evaluation import files (default full marks plus two options for the doubt cases), three Attendance options from iClicker Cloud, the Nov 25 FP Peer Review Result import.
+- **Open decisions for Davi:** peer-evaluation doubt cases, Issues EC per-issue value, Attendance rule, FP Instructor Grade, G2 Group 11 (no TA score), G3 three held teams, M03 for two groups at 0, late-work requests in the email drafts.
+- Working files: gitignored `_adm/_grade/2026F/final_grades_2026-12-14/`.
