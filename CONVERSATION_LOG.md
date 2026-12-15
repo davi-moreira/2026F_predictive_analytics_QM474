@@ -4984,3 +4984,10 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Drafted the "grades finalized" announcement (thank-you, error reports by Tue Dec 15 11:59 PM, curve planned for Wed Dec 16) in the gitignored `_announcements/2026F/`; not published pending Davi's review.
 - Published the "grades finalized" announcement on Brightspace at 6:51 PM EST, as drafted, on Davi's approval. Grade-review requests close Tue Dec 15 11:59 PM; the curve is planned for Wed Dec 16.
 - Sent the six student replies on Davi's word; all confirmed in Sent Items.
+
+## 2026-12-15 — Late student grade requests and DataCamp recount
+
+- Worked through the student emails that arrived after the grades-finalized announcement (Dec 14 evening to Dec 15 morning). Each request was checked against Brightspace, Qualtrics and the local submission downloads, and a reply draft was created for each (nothing sent).
+- Entered and read back on Dec 14: one Project Reflection 4 credit (on-time proof uploaded to the wrong folder), one DataCamp certificate counted, one Group Check-in make-up credited.
+- DataCamp audit: the first parse read only one certificate per page image, so pages holding two certificates lost one. A full recount corrected two students (3 -> 5) the same evening. The grading also used a 3-day spacing reading while the instructor's written Dec 1 clarification allows two days; the instructor chose the two-day reading for everyone (10 students +1), plus one local-date exception and one G3 team regrade. These entries wait for a Brightspace sign-in.
+- Decisions kept: Demo Day live scores stand (no recording); no extra credit for showcase awards; audience-review and peer-review results explained, unchanged.
