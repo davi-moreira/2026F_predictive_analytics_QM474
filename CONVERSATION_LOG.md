@@ -4999,3 +4999,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 ### 2026-12-15 (evening) — third inbox check
 
 - Three new student emails: a late Milestone 00 grade challenge (declined under the 3-day challenge rule; the change would not have moved the letter), a recommendation-letter request from a Fall 2025 student (accepted), and a meeting request (Teams invite sent for Wed Dec 16, Facilitator on). Three reply drafts updated in Outlook and waiting for Davi's send; follow-ups that needed no reply were archived.
+- The three replies were sent on Davi's word and confirmed in Sent Items; the answered emails were archived. No newer student mail.
