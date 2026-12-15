@@ -4993,3 +4993,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Decisions kept: Demo Day live scores stand (no recording); no extra credit for showcase awards; audience-review and peer-review results explained, unchanged.
 - Dec 15, after the instructor signed in to Brightspace: the 11 DataCamp regrades, the Group 26 G3 regrade (5/5) and one course-evaluation extra-credit proof (1/1) were entered and read back. All reply drafts remain unsent pending the instructor's word.
 - Dec 15, on the instructor's word: the ten student reply emails for these regrades were sent (eight through the mail connector, two from Outlook on the web) and confirmed in Sent Items.
+- Dec 15: the answered student emails of Dec 12-15 were moved from the Inbox to Archive (each checked against a sent reply); a fresh inbox check found no new student requests.
