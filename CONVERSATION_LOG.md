@@ -5032,3 +5032,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Checked every team's product link while signed out: all 26 open. Nine still point to the closed course AI workspace and may stop working; two teams sent new permanent links. Inventory kept in the gitignored showcase folder.
 - On Davi's word, sent 13 emails at 11:16 AM: four thank-you replies (three ask the student to remind teammates who haven't answered the consent form, no one named) and nine excited follow-ups to the form request that also ask the workspace teams for a new product link. The answered student emails were archived.
 - Open: 13 teams with an incomplete form get no follow-up before the Jan 11 reminder unless Davi asks.
+- 11:33 AM: on Davi's word, sent the same excited form follow-up (no link request) to the 13 remaining teams with an incomplete form. Every incomplete team has now been followed up; the Jan 11 reminder is next.
