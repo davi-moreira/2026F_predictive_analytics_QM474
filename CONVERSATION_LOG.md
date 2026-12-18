@@ -5027,3 +5027,8 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 
 - New course mail since Dec 17: two grade requests, three replies to the showcase permission emails (one student says the form is filled in; two teams sent new product links), and one thank-you. The Registrar's FERPA office sent an automatic reply (3-5 business days).
 - On the instructor's word, both grade requests were declined in a kind tone: one asked to reopen two team milestones after the review period (the grades stand; the milestones are team grades), and one asked about the curve and rounding (the curve is already in the released letters; no individual rounding; thresholds not disclosed). Both replies were sent and confirmed in Sent Items, and the answered emails plus the thank-you were archived. The showcase replies stay in the Inbox. Details stay in the gitignored grading log and showcase plan.
+
+### 2026-12-18 — Poster-to-Product link check and showcase follow-ups
+- Checked every team's product link while signed out: all 26 open. Nine still point to the closed course AI workspace and may stop working; two teams sent new permanent links. Inventory kept in the gitignored showcase folder.
+- On Davi's word, sent 13 emails at 11:16 AM: four thank-you replies (three ask the student to remind teammates who haven't answered the consent form, no one named) and nine excited follow-ups to the form request that also ask the workspace teams for a new product link. The answered student emails were archived.
+- Open: 13 teams with an incomplete form get no follow-up before the Jan 11 reminder unless Davi asks.
