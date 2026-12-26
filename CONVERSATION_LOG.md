@@ -5034,3 +5034,7 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Open: 13 teams with an incomplete form get no follow-up before the Jan 11 reminder unless Davi asks.
 - 11:33 AM: on Davi's word, sent the same excited form follow-up (no link request) to the 13 remaining teams with an incomplete form. Every incomplete team has now been followed up; the Jan 11 reminder is next.
 - Dec 21: inbox check for the showcase. Two more teams moved their product to permanent hosting; both new links open signed out, and seven products remain on the cancelled course workspace (all still open). Drafted (not sent) ten replies: thanks plus conditional teammate nudges, one grade-scale question answered as before, one TA inquiry.
+
+### 2026-12-26 — Poster-to-Product permission form check
+- Read the permission form and the inbox: 59 of 94 students have answered and 35 have not; four teams are complete. No new student replies about the form since Dec 22, and no answer yet from the Registrar beyond the automatic reply (Purdue is closed through Jan 3).
+- Drafted, not sent: one reminder to the 35 students (Bcc), planned for Mon Dec 28. The Jan 11 reminder stays as the last one. Details stay in the gitignored showcase plan.
