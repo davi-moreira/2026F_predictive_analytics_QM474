@@ -5040,3 +5040,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 - Drafted, not sent: one reminder to the 35 students (Bcc), planned for Mon Dec 28. The Jan 11 reminder stays as the last one. Details stay in the gitignored showcase plan.
 - Dec 26 (later): on the instructor's word, the reminder was scheduled in Outlook for Mon Dec 28, 9:00 AM ET, after the form was re-read (no new answers). Next: confirm it in Sent Items after it goes out.
 - Dec 26 (later): four older reply drafts were updated in Outlook, not sent: two teams are now complete, and two drafts repeated the reminder. Ten reply drafts are still unsent.
+- Dec 26 (later): the four updated replies were sent on Davi's word and the answered emails were archived. Six older reply drafts are still unsent.
