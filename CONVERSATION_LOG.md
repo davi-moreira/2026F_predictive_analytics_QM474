@@ -5038,3 +5038,4 @@ Five Outlook drafts (not sent) carry the QM Showcase judging rubric (four criter
 ### 2026-12-26 — Poster-to-Product permission form check
 - Read the permission form and the inbox: 59 of 94 students have answered and 35 have not; four teams are complete. No new student replies about the form since Dec 22, and no answer yet from the Registrar beyond the automatic reply (Purdue is closed through Jan 3).
 - Drafted, not sent: one reminder to the 35 students (Bcc), planned for Mon Dec 28. The Jan 11 reminder stays as the last one. Details stay in the gitignored showcase plan.
+- Dec 26 (later): on the instructor's word, the reminder was scheduled in Outlook for Mon Dec 28, 9:00 AM ET, after the form was re-read (no new answers). Next: confirm it in Sent Items after it goes out.
